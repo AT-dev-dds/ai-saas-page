@@ -60,7 +60,7 @@ export function CTASection() {
   return (
     <section 
       ref={sectionRef} 
-      className="relative min-h-[80vh] flex items-center justify-center overflow-hidden bg-[#050505]"
+      className="relative min-h-[80vh] py-20 flex items-center justify-center overflow-hidden bg-[#050505]"
     >
       {/* THE HYPER-TUNNEL (Monolith Atmosphere) */}
       <div 
@@ -92,7 +92,7 @@ export function CTASection() {
                <span className="cta-monolith-line block">Ready to</span>
             </div>
             <div className="overflow-hidden">
-               <span className="cta-monolith-line block text-stroke-white opacity-20">Synchronize</span>
+               <span className="text-[10vw] cta-monolith-line block text-stroke-white my-[4px]">Synchronize</span>
             </div>
             <div className="overflow-hidden">
                <span className="cta-monolith-line block text-brand-neon">Intelligence?</span>
@@ -104,7 +104,7 @@ export function CTASection() {
              <motion.button
                whileHover={{ scale: 1.1, backgroundColor: 'rgba(218,255,2,1)', color: '#050505' }}
                whileTap={{ scale: 0.95 }}
-               className="group relative flex h-48 w-48 items-center justify-center rounded-full border border-white/10 bg-white/[0.02] backdrop-blur-3xl transition-all duration-700 shadow-2xl"
+               className="group relative flex h-48 w-48 items-center justify-center rounded-full bg-white/[0.02] backdrop-blur-3xl transition-all duration-700 shadow-2xl"
              >
                 <div className="absolute inset-0 rounded-full bg-brand-neon opacity-0 group-hover:opacity-20 blur-[40px] transition-opacity duration-700" />
                 <ArrowRight className="h-12 w-12 group-hover:translate-x-2 transition-transform duration-500" strokeWidth={1.5} />
