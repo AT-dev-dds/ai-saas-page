@@ -5,7 +5,12 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 
 gsap.registerPlugin(ScrollTrigger)
 
-export function HeroSection() {
+interface HeroSectionProps {
+  onEntryComplete?: () => void
+  isLoaded?: boolean
+}
+
+export function HeroSection({ onEntryComplete, isLoaded }: HeroSectionProps) {
   const sectionRef = useRef<HTMLElement | null>(null)
   const heroStageRef = useRef<HTMLDivElement | null>(null)
   const subheadingRef = useRef<HTMLParagraphElement | null>(null)
@@ -55,7 +60,12 @@ export function HeroSection() {
       const particles = particleRefs.current.filter(Boolean) as HTMLDivElement[]
       const nextSection = document.querySelector('.next-section')
 
-      const intro = gsap.timeline({ defaults: { ease: 'expo.out' } })
+      const intro = gsap.timeline({ 
+        defaults: { ease: 'expo.out' },
+        onComplete: () => {
+          if (onEntryComplete) onEntryComplete()
+        }
+      })
       intro
         .fromTo(orb, { scale: 0, opacity: 0.24 }, { scale: 1.3, opacity: 1, duration: 1.1 })
         .from(
@@ -227,6 +237,7 @@ export function HeroSection() {
 
   return (
     <section
+      id="home"
       ref={sectionRef}
       onMouseMove={handleParallax}
       onMouseLeave={handleParallaxLeave}

@@ -171,7 +171,7 @@ const modules = [
     id: 'intel',
     title: 'Main Intelligence Dashboard',
     description: 'See your call performance clearly, with a complete view across your agency, all in one central dashboard.',
-    image: 'https://media.canva.com/v2/image-resize/format:PNG/height:912/quality:100/uri:ifs%3A%2F%2FM%2Fb57a47fa-f58c-4b27-91f8-44ab52ca6099/watermark:F/width:1600?csig=AAAAAAAAAAAAAAAAAAAAAEjXzsu4Ccbj2YkAIsqQeWA1W0EMMQg1HgsEyXGjeGXS&exp=1776698578&osig=AAAAAAAAAAAAAAAAAAAAAAml0ED7JZYG0lUxhCPE3H_kUgsPngsWy2dVvAoZNgab&signer=media-rpc&x-canva-quality=screen_3x',
+    image: 'https://media.istockphoto.com/id/2096475191/photo/data-analytics-automated-with-ai-technology-big-data-business-analytics-and-artificial.jpg?s=612x612&w=0&k=20&c=JfgQEyufL3bCy2v5z_n8UQMBcx1WZyvstin8UyEeGKU=',
     accent: '#DAFF02', // Neon green
     rotation: -2,
   },
@@ -179,7 +179,7 @@ const modules = [
     id: 'analytics',
     title: 'AI Analytics Dashboard',
     description: 'Understand what your calls are telling you. AI turns conversations into insights, making trends & missed opportunities immediately visible.',
-    image: 'https://media.canva.com/v2/image-resize/format:PNG/height:912/quality:100/uri:ifs%3A%2F%2FM%2F69f9e226-e97b-4126-9560-d8c8f2c89967/watermark:F/width:1600?csig=AAAAAAAAAAAAAAAAAAAAAGpHWLPhMhPuKFY6SV5xAxggl1MJaXRgup0ZnLz-QI8P&exp=1776698923&osig=AAAAAAAAAAAAAAAAAAAAAKxLDRnehMcKRT274HqL0V3BXZU0ESVos2xU3Xt-HtjN&signer=media-rpc&x-canva-quality=screen_3x',
+    image: 'https://www.shutterstock.com/image-illustration/ai-robot-big-data-analytics-600nw-2679707427.jpg',
     accent: '#685BC7', // Lavender
     rotation: 3,
   },
@@ -187,7 +187,7 @@ const modules = [
     id: 'coaching',
     title: 'Leaderboards & Coaching',
     description: 'See top performers and improve team quality. Identify leaders and coach your team with data-driven insights.',
-    image: 'https://media.canva.com/v2/image-resize/format:PNG/height:912/quality:100/uri:ifs%3A%2F%2FM%2Fc5204e00-5c01-4209-a6f4-f3f06cbbdc73/watermark:F/width:1600?csig=AAAAAAAAAAAAAAAAAAAAAEKp8Un8UJTtruT0CeNaAAg2Fmpqz6opd_j_uBvV4SZO&exp=1776701671&osig=AAAAAAAAAAAAAAAAAAAAAI778_QUXP0NK95xQ76YjikcdGsdJPTAgz3L8sNq_68j&signer=media-rpc&x-canva-quality=screen_3x',
+    image: 'https://datasciencedojo.com/wp-content/uploads/2025/09/Image_fx1-3.jpg',
     accent: '#FE572A', // Vibes Orange
     rotation: -1,
   },
@@ -284,7 +284,7 @@ export function DashboardSection() {
   }, [])
 
   return (
-    <section ref={sectionRef} className="relative min-h-screen w-full py-32 bg-[#2A2A2A] overflow-hidden">
+    <section id="dashboard" ref={sectionRef} className="relative min-h-screen w-full py-32 bg-[#2A2A2A] overflow-hidden">
       
       {/* Decorative Background Elements (Like the video's stars/circles) */}
       <div 

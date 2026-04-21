@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react'
 import gsap from 'gsap'
 
-export function Cursor() {
+export function Cursor() {  
   const dotRef = useRef<HTMLDivElement | null>(null)
   const ringRef = useRef<HTMLDivElement | null>(null)
 
@@ -111,7 +111,7 @@ export function Cursor() {
         ref={ringRef} 
         className="custom-cursor-ring fixed left-0 top-0 z-[100] hidden md:flex items-center justify-center opacity-35 pointer-events-none"
       >
-        <span className="cursor-text absolute font-figtree text-[10px] font-bold uppercase tracking-widest text-neon opacity-0 scale-50">
+        <span className="cursor-text absolute font-figtree text-[10px] font-bold uppercase tracking-widest text-brand-neon opacity-0 scale-50">
           Explore
         </span>
       </div>

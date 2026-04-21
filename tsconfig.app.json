@@ -12,8 +12,14 @@
     "allowImportingTsExtensions": true,
     "verbatimModuleSyntax": true,
     "moduleDetection": "force",
+    "experimentalDecorators": true,
+    "useDefineForClassFields": false,
     "noEmit": true,
     "jsx": "react-jsx",
+    "allowJs": true,
+    "paths": {
+      "@/*": ["./*"]
+    },
 
     /* Linting */
     "noUnusedLocals": true,
